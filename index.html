@@ -59,7 +59,7 @@ let focusMode="list";
 
 async function init(){
   try{
-    const res=await fetch("https://boru-pc-tv.vercel.app/");
+    const res=await fetch("http://kubitv.rf.gd/?i=1");
     const text=await res.text();
     const match=text.match(/const channelsData = ([\s\S]*?);/);
     if(!match) return;
