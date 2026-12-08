@@ -59,7 +59,7 @@ let focusMode="list";
 
 async function init(){
   try{
-    const res=await fetch("https://bizimtv-atakan1983.vercel.app/api/playlist.m3u");
+    const res=await fetch("https://bizimtv-atakan1983.vercel.app/");
     const text=await res.text();
     const match=text.match(/const channelsData = ([\s\S]*?);/);
     if(!match) return;
